@@ -16,6 +16,12 @@ As the main idea  of this project. There are attributes in my primary userstore 
 **Rich picture to the problem** : 
 ![gsoc_rich_picture 2](https://user-images.githubusercontent.com/27561022/40477741-d1352bb6-5f64-11e8-8092-811cbd17a021.png)
 
+### **Implementations**
+***
+* Implementation of custom user store
+* Implementation of Web Service
+* Implementation of claims and Test cases
+
 ### Timeline
 ***
 * **March 27, 2018 - April 22, 2018**	
