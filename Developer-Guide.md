@@ -1,4 +1,4 @@
-## Developers guide
+## Developers guide for custom Authenticator
 ***
 
 This page will highlight the steps to configure Identity server and other manual operations that should configure during the project implementation.
