@@ -1,4 +1,4 @@
-# Deployment details
+# Developer Guide
 ***
 
 ### Authenticator configuration step by step
